@@ -1,0 +1,5 @@
+Flask
+undetected-chromedriver
+pandas
+setuptools
+python-dotenv

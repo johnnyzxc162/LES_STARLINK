@@ -1,0 +1,18 @@
+# Environment variables (contains sensitive account URLs)
+.env
+
+# Scraped output data
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
